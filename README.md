@@ -61,10 +61,24 @@ Testes: `python3 -m unittest discover -s testes -t .`
 | `ajuda.py`, `creditos.py` | Textos da ajuda e dos créditos |
 | `simular_balanceamento.py` | Joga milhares de partidas para ajustar a dificuldade |
 
-## Créditos
+## Créditos e agradecimentos
 
-- Desenvolvimento: Leonardo dos Santos Barcella, com assistência de IA (Claude, da Anthropic).
-- Personagens: *Hero Knight* e *Monsters Creatures Fantasy*, por [LuizMelo](https://luizmelo.itch.io) (CC0).
-- Fundo: *The Dungeon Pack - Parallax Background*, por [Pixfinity](https://pixfinity.itch.io).
-- Fonte: VT323, por Peter Hull (SIL Open Font License; texto em `assets/fontes/OFL-VT323.txt`).
-- Sons e música: gerados por código neste projeto.
+Este jogo só existe porque artistas e criadores compartilham o trabalho deles de graça. Obrigado!
+
+| O quê | Autor(a) | Licença / uso | Link |
+| --- | --- | --- | --- |
+| Guerreiro (*Hero Knight*) | LuizMelo | CC0 | [luizmelo.itch.io/hero-knight](https://luizmelo.itch.io/hero-knight) |
+| Cogumelo, Goblin, Olho Voador e Esqueleto (*Monsters Creatures Fantasy*) | LuizMelo | CC0 | [luizmelo.itch.io/monsters-creatures-fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy) |
+| Fundo da caverna (*The Dungeon Pack - Parallax Background*) | Pixfinity | uso livre, inclusive em projetos comerciais (conforme a página do autor) | [pixfinity.itch.io/the-dungeon-pack](https://pixfinity.itch.io/the-dungeon-pack) |
+| Fonte *VT323* | Peter Hull (The VT323 Project Authors) | SIL Open Font License 1.1 (texto em `assets/fontes/OFL-VT323.txt`) | [fonts.google.com/specimen/VT323](https://fonts.google.com/specimen/VT323) |
+
+Perfis dos autores: [LuizMelo](https://luizmelo.itch.io) e [Pixfinity](https://pixfinity.itch.io).
+Vale conhecer o resto do trabalho deles.
+
+**Sons e música:** gerados por código neste próprio projeto (`ferramentas/gerar_sons.py`), sem arquivos de terceiros.
+
+**Ferramentas:** [Python](https://www.python.org), [pygame](https://www.pygame.org) e [PyInstaller](https://pyinstaller.org).
+
+**Inspirações:** *Slice & Dice* e *Die in the Dungeon*.
+
+**Desenvolvimento:** Leonardo dos Santos Barcella, com assistência de IA (Claude, da Anthropic).
