@@ -1,0 +1,21 @@
+Desenvolvimento
+  Leonardo dos Santos Barcella
+  Feito com Python e pygame, com assistência de IA (Claude, da Anthropic).
+
+Inspirações:
+  Slice & Dice e Die in the Dungeon (jogos de combate e roguelite com dados).
+
+Personagens (licença CC0 - Creative Commons Zero):
+  Hero Knight ...................... por LuizMelo  https://luizmelo.itch.io/hero-knight
+  Monsters Creatures Fantasy ....... por LuizMelo  https://luizmelo.itch.io/monsters-creatures-fantasy
+      (Cogumelo, Goblin, Olho Voador e Esqueleto)
+
+Fundo:
+  The Dungeon Pack - Parallax Background .. por Pixfinity  https://pixfinity.itch.io/the-dungeon-pack
+  (o autor libera o uso em projetos comerciais e com modificações)
+
+Fonte (licença SIL Open Font License 1.1, texto em assets/fontes/OFL-VT323.txt):
+  VT323 ............................ por Peter Hull  https://fonts.google.com/specimen/VT323
+
+Sons e música:
+  Gerados por código no próprio projeto (ferramentas/gerar_sons.py).

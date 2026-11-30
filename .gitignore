@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Gerado ao executar o jogo (volumes escolhidos pelo jogador)
+config_usuario.json
+
+# Build do executavel (PyInstaller)
+build/
+dist/
+*.spec
+
+# Arquivos de assets que nao sao usados pelo jogo
+assets/monstros/Monster_Creatures_Fantasy(Version 1.3)/
+assets/fundo/ParallaxBackground/*.aseprite
