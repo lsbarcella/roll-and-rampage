@@ -8,7 +8,7 @@ mais fácil ou mais difícil, mexa só neste arquivo (não precisa tocar na lóg
 LARGURA = 800
 ALTURA = 600
 FPS = 60
-TITULO = "Dicey Dungeon Adventure"
+TITULO = "Roll & Rampage"
 
 # ---------------------------------------------------------------- Fonte (arquivo em assets/fontes)
 # VT323: fonte monoespaçada com visual de terminal/pixel (licença OFL). Para testar outra,

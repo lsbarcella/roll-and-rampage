@@ -1,4 +1,4 @@
-# Dicey Dungeon Adventure
+# Roll & Rampage
 
 Demo de um jogo 2D de combate em turnos com dados e cartas de upgrade (estilo roguelite),
 feito em **Python + pygame**. Você é um guerreiro e enfrenta, em sequência, um Cogumelo,
@@ -41,9 +41,9 @@ Testes: `python3 -m unittest discover -s testes -t .`
 ## Gerando o executável no Windows
 
 1. Instale o Python em <https://www.python.org/downloads/> (marque **Add python.exe to PATH**).
-2. Baixe o projeto (`git clone https://github.com/lsbarcella/dicey-dungeon-adventure.git`) e abra a pasta.
+2. Baixe o projeto (`git clone https://github.com/lsbarcella/roll-and-rampage.git`) e abra a pasta.
 3. Dê dois cliques em `build_windows.bat`.
-4. O resultado fica em `dist\`: o `DiceyDungeonAdventure.exe` e a pasta `assets`.
+4. O resultado fica em `dist\`: o `RollAndRampage.exe` e a pasta `assets`.
    **Os dois precisam ficar juntos** (as imagens e os sons não ficam dentro do `.exe`).
    Para entregar, compacte o conteúdo de `dist` em um `.zip`.
 
